@@ -23,4 +23,4 @@ The plugin keeps no data of its own. Your tracker stays in your workspace or fol
 
 ## Contact
 
-Open an issue at https://github.com/ashokkari/life-admin/issues.
+Open an issue on the plugin's GitHub page.

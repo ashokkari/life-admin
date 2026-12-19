@@ -13,7 +13,7 @@ One row per item. Use these columns, in this order, in every skill of the plugin
 | Date type | What the key date is | Return window closes |
 | Status | Open, Waiting on them, Waiting on me, Done, Dismissed | Open |
 | Next action | One verb-first step | Print return label |
-| Source | Sender, date and subject of the email it came from | orders@acme.example, 2026-12-05, "Your order shipped" |
+| Source | Sender, date and subject of the email it came from | Acme Sports order email, 2026-12-05, "Your order shipped" |
 | Notes | Assumptions, policy details, reference numbers | Policy assumed 30 days; not stated in email |
 
 ## Where the tracker lives

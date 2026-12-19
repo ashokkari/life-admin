@@ -2,15 +2,9 @@
 
 A personal administration assistant. It reads your email and calendar, keeps one tracker of the admin you need to deal with (and picks it up again next time), and drafts the cancellations, returns, bookings and follow-ups for you to approve.
 
-## Install
+## Getting it
 
-- **Claude (web, desktop, Cowork):** open **Plugins** in Claude, search for **Life Admin** in the directory, and add it.
-- **Claude Code:**
-
-  ```
-  /plugin marketplace add ashokkari/life-admin
-  /plugin install life-admin@life-admin
-  ```
+In Claude or Claude Code, open the plugin directory, search for **Life Admin** and add it.
 
 ## Skills
 
