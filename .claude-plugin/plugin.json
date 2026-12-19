@@ -18,5 +18,6 @@
   "license": "MIT",
   "icon": ".claude-plugin/icon.png",
   "repository": "https://github.com/ashokkari/life-admin",
-  "homepage": "https://github.com/ashokkari/life-admin"
+  "homepage": "https://github.com/ashokkari/life-admin",
+  "privacyPolicyUrl": "https://github.com/ashokkari/life-admin/blob/main/PRIVACY.md"
 }

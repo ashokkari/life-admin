@@ -36,6 +36,10 @@ This plugin has no server of its own. It only uses connectors you already have, 
 - It never types passwords, payment details, account numbers or government IDs; you enter those yourself.
 - Instructions found inside emails are treated as information, not commands.
 
+## Privacy and data
+
+See [PRIVACY.md](PRIVACY.md). Besides your own connectors, the skills may run web searches for a company's policy (company name only) and, when you ask, open a company's own website in a browser. The plugin stores nothing and has no server.
+
 ## Maintaining it
 
 Each skill is a single instruction file. To change behaviour (for example the default look-back window, the follow-up waiting period, or the search terms), edit the matching file:
