@@ -1,0 +1,11 @@
+{
+  "name": "life-admin",
+  "owner": { "name": "Ashok Kari" },
+  "plugins": [
+    {
+      "name": "life-admin",
+      "source": "./",
+      "description": "Personal administration assistant: subscriptions, bills, returns, appointments, paperwork and follow-ups, with approval before any action."
+    }
+  ]
+}

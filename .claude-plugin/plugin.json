@@ -1,0 +1,22 @@
+{
+  "name": "life-admin",
+  "version": "0.1.0",
+  "description": "Personal administration assistant: finds subscriptions, bills, return deadlines, appointments to book and paperwork in your email, keeps one tracker of it all, and drafts the cancellations, returns, bookings and follow-ups for your approval.",
+  "author": {
+    "name": "Ashok Kari"
+  },
+  "keywords": [
+    "personal",
+    "subscriptions",
+    "returns",
+    "refunds",
+    "warranties",
+    "appointments",
+    "paperwork",
+    "follow-up"
+  ],
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png",
+  "repository": "https://github.com/ashokkari/life-admin",
+  "homepage": "https://github.com/ashokkari/life-admin"
+}
