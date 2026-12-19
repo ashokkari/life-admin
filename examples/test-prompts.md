@@ -1,6 +1,6 @@
 # Test prompts
 
-Use these to check the plugin after a change. Each lists what a good result does. Companies in `sample-tracker.csv` are made up.
+Use these to check the plugin after a change. Each lists what a good result does. Companies in `sample-tracker.md` are made up.
 
 ## 1. First sweep
 **Prompt:** "Run my admin sweep for the last 90 days."

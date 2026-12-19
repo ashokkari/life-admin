@@ -1,6 +1,6 @@
 {
   "name": "life-admin",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Personal administration assistant: finds subscriptions, bills, return deadlines, appointments to book and paperwork in your email, keeps one tracker of it all, and drafts the cancellations, returns, bookings and follow-ups for your approval.",
   "author": {
     "name": "Ashok Kari"
