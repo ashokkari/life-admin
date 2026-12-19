@@ -22,7 +22,7 @@ Find recurring charges, show what they cost per month and per year, flag waste, 
    - Duplicate or overlapping services (two music services, two cloud storage plans, a bundle that already includes a separately paid service).
    - Not used: only when there is evidence (for example no login or usage emails) and say it is a guess otherwise.
    - Annual renewal within 30 days.
-4. **Report.** Total monthly and annual spend, then the flagged items with potential annual savings, then the rest. Deliver as a spreadsheet when the session can make one; otherwise a table.
+4. **Report.** Total monthly and annual spend, then the flagged items with potential annual savings, then the rest. Save the rows to the tracker (see Tracker below) and show the summary in the reply.
 5. **Ask** which items to keep, cancel, downgrade or negotiate.
 
 ## Cancelling
@@ -40,6 +40,10 @@ For each item the user chooses to cancel:
 ## Negotiating
 
 For bills that are commonly negotiable (internet, mobile, insurance, some streaming retention offers), draft a short, polite request: current price, tenure, competitor price if the user supplies one, and the ask. Never invent a competitor offer or a fact about the user.
+
+## Tracker
+
+Read and update the same **Life Admin Tracker** that the admin-sweep skill keeps (a spreadsheet artifact titled "Life Admin Tracker", or `life-admin-tracker.csv` / `.xlsx` the user keeps). Load it first if it exists, update only the rows this skill touches, and save it back to the same place. If no tracker exists, offer to run the admin sweep, or create the tracker with this skill's rows using the same columns: ID, Category, Item, Counterparty, Amount, Key date, Date type, Status, Next action, Source, Notes.
 
 ## Rules
 

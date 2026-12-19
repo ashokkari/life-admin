@@ -1,10 +1,10 @@
 # Life Admin
 
-A personal administration assistant. It reads your email and calendar, keeps one tracker of the admin you need to deal with, and drafts the cancellations, returns, bookings and follow-ups for you to approve.
+A personal administration assistant. It reads your email and calendar, keeps one tracker of the admin you need to deal with (and picks it up again next time), and drafts the cancellations, returns, bookings and follow-ups for you to approve.
 
 ## Install
 
-- **Claude (Cowork):** download `life-admin.plugin` from the Releases page, or this repository as a ZIP, then choose Add > Upload plugin.
+- **Claude (web, desktop, Cowork):** open **Plugins** in Claude, search for **Life Admin** in the directory, and add it.
 - **Claude Code:**
 
   ```
@@ -25,7 +25,7 @@ A personal administration assistant. It reads your email and calendar, keeps one
 ## What it needs
 
 - A mail connector: Gmail or Outlook (required).
-- A calendar connector, such as Outlook (for appointments).
+- A calendar connector: Google Calendar or Outlook (for appointments).
 - Optional: a read-only bank or card plugin such as Sprout, a form-filling plugin such as PaperPorter, and a browser for websites.
 
 This plugin has no server of its own. It only uses connectors you already have, so there is nothing to host and nothing to update when a provider changes its API.
@@ -38,17 +38,21 @@ This plugin has no server of its own. It only uses connectors you already have, 
 
 ## Privacy and data
 
-See [PRIVACY.md](PRIVACY.md). Besides your own connectors, the skills may run web searches for a company's policy (company name only) and, when you ask, open a company's own website in a browser. The plugin stores nothing and has no server.
+See [PRIVACY.md](PRIVACY.md). Besides your own connectors, the skills may run web searches for a company's policy (company name only) and, when you ask, open a company's own website in a browser. The plugin has no server and keeps no data of its own; your tracker is saved in your own Claude workspace or folder.
 
 ## Maintaining it
 
 Each skill is a single instruction file. To change behaviour (for example the default look-back window, the follow-up waiting period, or the search terms), edit the matching file:
 
 - Search terms: `skills/admin-sweep/references/search-terms.md`
-- Tracker columns and statuses: `skills/admin-sweep/references/tracker-format.md`
+- Tracker columns, statuses and where it is saved: `skills/admin-sweep/references/tracker-format.md`
 - Follow-up timing: `skills/paperwork-follow-ups/SKILL.md`
 
 Bump the version in `.claude-plugin/plugin.json` when you change it.
+
+## Examples
+
+See [examples/](examples/) for a sample tracker and test prompts with what a good result looks like.
 
 ## Example prompts
 

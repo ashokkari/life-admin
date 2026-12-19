@@ -37,6 +37,10 @@ Search for refund or credit emails matching the order number. If none appears wi
 
 Collect: product, model and serial number if present in emails, purchase date, proof of purchase (the order email), description of the fault from the user. Draft the claim message or list the manufacturer's claim steps from its own website. Get approval before sending.
 
+## Tracker
+
+Read and update the same **Life Admin Tracker** that the admin-sweep skill keeps (a spreadsheet artifact titled "Life Admin Tracker", or `life-admin-tracker.csv` / `.xlsx` the user keeps). Load it first if it exists, update only the rows this skill touches, and save it back to the same place. If no tracker exists, offer to run the admin sweep, or create the tracker with this skill's rows using the same columns: ID, Category, Item, Counterparty, Amount, Key date, Date type, Status, Next action, Source, Notes.
+
 ## Rules
 
 - Never enter payment or bank details. Refund destinations are the user's choice, entered by them.

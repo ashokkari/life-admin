@@ -28,6 +28,10 @@ Track deadlines for forms, claims and renewals; organize the documents each one 
 4. **Get explicit approval before sending.** Then update the row's Notes with the follow-up date.
 5. If the user wants a regular check, offer a scheduled task (for example weekly) that runs this follow-up pass and reports what needs them, without sending anything.
 
+## Tracker
+
+Read and update the same **Life Admin Tracker** that the admin-sweep skill keeps (a spreadsheet artifact titled "Life Admin Tracker", or `life-admin-tracker.csv` / `.xlsx` the user keeps). Load it first if it exists, update only the rows this skill touches, and save it back to the same place. If no tracker exists, offer to run the admin sweep, or create the tracker with this skill's rows using the same columns: ID, Category, Item, Counterparty, Amount, Key date, Date type, Status, Next action, Source, Notes.
+
 ## Rules
 
 - Never type government IDs, insurance member numbers, bank details or passwords into anything; the user does.

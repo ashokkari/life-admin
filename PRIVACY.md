@@ -9,7 +9,7 @@ Life Admin is a set of instructions (skills) for Claude. It has no server, datab
 
 ## What it writes
 
-- A tracker (a table or spreadsheet) in your Claude session.
+- One tracker, "Life Admin Tracker", saved where you keep it: a spreadsheet in your own Claude workspace, or a file in a folder you choose.
 - Email drafts in your own mailbox, and calendar events, only after you approve each one.
 
 ## Where data goes besides your connectors
@@ -19,7 +19,7 @@ Life Admin is a set of instructions (skills) for Claude. It has no server, datab
 
 ## Retention
 
-The plugin stores nothing. What Claude keeps from your conversations is governed by your Claude account settings and Anthropic's privacy policy, and what your mail and calendar providers keep is governed by theirs.
+The plugin keeps no data of its own. Your tracker stays in your workspace or folder until you delete it. What Claude keeps from your conversations is governed by your Claude account settings and Anthropic's privacy policy, and what your mail and calendar providers keep is governed by theirs.
 
 ## Contact
 
